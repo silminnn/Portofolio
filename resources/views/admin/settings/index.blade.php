@@ -156,6 +156,7 @@
                         <label for="platform" class="block text-xs font-semibold text-on-surface mb-1">Platform Name <span class="text-error">*</span></label>
                         <input type="text" id="platform" name="platform" placeholder="e.g. GitHub, LinkedIn, Twitter" required
                                class="w-full bg-surface border border-outline-variant rounded-lg p-2 text-xs text-on-surface focus:border-primary focus:outline-none">
+                        <p class="text-xs text-secondary mt-1">Logo otomatis: GitHub, LinkedIn, Instagram, YouTube, TikTok, X, Facebook, Telegram, WhatsApp.</p>
                     </div>
 
                     <div>
