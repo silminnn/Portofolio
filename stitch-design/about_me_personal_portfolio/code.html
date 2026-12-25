@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Me - DevPortfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2d3133",
+                    "surface-container-high": "#e6e8ea",
+                    "on-secondary-container": "#586377",
+                    "on-primary-container": "#eeefff",
+                    "primary-container": "#2563eb",
+                    "on-background": "#191c1e",
+                    "tertiary-container": "#606e83",
+                    "on-surface": "#191c1e",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#0053db",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#0d1c2e",
+                    "secondary-fixed": "#d8e3fb",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c3c6d7",
+                    "secondary-container": "#d5e0f8",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#111c2d",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "primary": "#004ac6",
+                    "outline": "#737686",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#f7f9fb",
+                    "primary-fixed": "#dbe1ff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#d5e3fc",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#434655",
+                    "on-tertiary-container": "#e9f0ff",
+                    "on-primary-fixed": "#00174b",
+                    "tertiary": "#48566a",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "surface-container-low": "#f2f4f6",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "surface-container": "#eceef0",
+                    "inverse-primary": "#b4c5ff",
+                    "surface-dim": "#d8dadc",
+                    "secondary": "#545f73",
+                    "tertiary-fixed-dim": "#b9c7df",
+                    "background": "#f7f9fb",
+                    "surface": "#f7f9fb",
+                    "on-tertiary-fixed-variant": "#3a485b",
+                    "primary-fixed-dim": "#b4c5ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "48px",
+                    "section-padding": "80px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "stack-lg": "32px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-sm": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-lg": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .material-symbols-outlined {
+          font-family: 'Material Symbols Outlined';
+          font-weight: normal;
+          font-style: normal;
+          font-size: 24px;
+          line-height: 1;
+          letter-spacing: normal;
+          text-transform: none;
+          display: inline-block;
+          white-space: nowrap;
+          word-wrap: normal;
+          direction: ltr;
+          -webkit-font-feature-settings: 'liga';
+          -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<nav class="bg-surface border-b border-outline-variant sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center px-margin-desktop w-full max-w-container-max mx-auto h-20">
+<!-- Brand -->
+<div class="text-body-lg font-headline-md font-bold text-on-surface">
+                DevPortfolio
+            </div>
+<!-- Navigation Links (Web only) -->
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-label-md font-label-md text-secondary hover:text-primary transition-colors duration-200 cursor-pointer active:scale-95" href="#">Home</a>
+<a class="text-label-md font-label-md text-primary border-b-2 border-primary pb-1 cursor-pointer active:scale-95" href="#">About</a>
+<a class="text-label-md font-label-md text-secondary hover:text-primary transition-colors duration-200 cursor-pointer active:scale-95" href="#">Projects</a>
+<a class="text-label-md font-label-md text-secondary hover:text-primary transition-colors duration-200 cursor-pointer active:scale-95" href="#">Experience</a>
+<a class="text-label-md font-label-md text-secondary hover:text-primary transition-colors duration-200 cursor-pointer active:scale-95" href="#">Skills</a>
+<a class="text-label-md font-label-md text-secondary hover:text-primary transition-colors duration-200 cursor-pointer active:scale-95" href="#">Contact</a>
+</div>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-lg cursor-pointer transition-all active:scale-95 hover:bg-surface-tint">
+                    Hire Me
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Image & Quick Info (Bento Style) -->
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<!-- Profile Image Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-md flex flex-col items-center shadow-sm">
+<div class="w-48 h-48 rounded-xl overflow-hidden mb-stack-md border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a software developer in a modern, well-lit studio setting. The subject is looking confidently at the camera, conveying approachability and technical expertise. The background is slightly blurred but suggests a high-end office environment. Lighting is soft and bright, aligning with a modern minimal light-mode aesthetic. Colors are natural with subtle blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc5b-SxD6vdColshubVDj9YJkspMRwUahjmh-bGXXdl3uRqenMvorSuEMm_74uWy5GLHlxr9Qag1XhZVPdLBkVxT1pcAFDFJNz455ufITeAzfkNOZS1TVKPGxWNrFrMUqHHB8xjULdxvYQRDORabPAl4npqHk3kfMq3xwyBybc4sB_KfVze1ftyGGjfaAX4HL2_P2aEILK5dfB3bfpl2qiBkZUi9m6xyagP75ZHQEspKXJwPxABCsxqA"/>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-stack-sm text-center">Jane Developer</h2>
+<p class="text-label-md font-label-md text-secondary text-center">Full Stack Engineer &amp; UI Designer</p>
+<div class="flex gap-stack-sm mt-stack-md w-full justify-center">
+<button class="p-2 border border-outline-variant rounded-full text-secondary hover:text-primary hover:border-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">link</span>
+</button>
+<button class="p-2 border border-outline-variant rounded-full text-secondary hover:text-primary hover:border-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">mail</span>
+</button>
+</div>
+</div>
+<!-- Quick Focus Areas -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg shadow-sm">
+<h3 class="text-label-md font-label-md font-bold text-on-surface mb-stack-md uppercase tracking-wider">Core Focus</h3>
+<div class="flex flex-wrap gap-stack-sm">
+<span class="bg-surface-container-low border border-outline-variant text-secondary text-label-sm font-label-sm px-3 py-1 rounded-full">Frontend Arch</span>
+<span class="bg-surface-container-low border border-outline-variant text-secondary text-label-sm font-label-sm px-3 py-1 rounded-full">UX Design</span>
+<span class="bg-surface-container-low border border-outline-variant text-secondary text-label-sm font-label-sm px-3 py-1 rounded-full">Node.js</span>
+<span class="bg-surface-container-low border border-outline-variant text-secondary text-label-sm font-label-sm px-3 py-1 rounded-full">System Design</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Content Blocks -->
+<div class="lg:col-span-8 flex flex-col gap-stack-lg">
+<!-- Header -->
+<div>
+<h1 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-surface mb-stack-sm">About Me</h1>
+<div class="w-16 h-1 bg-primary rounded-full"></div>
+</div>
+<!-- Description Block -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg shadow-sm">
+<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
+                        I am a dedicated software engineer with a passion for creating elegant, functional, and user-centric digital experiences. Bridging the gap between complex technical architecture and intuitive design, I strive to build applications that not only perform flawlessly but also delight users. My approach marries clean, maintainable code with a sharp eye for modern aesthetics.
+                    </p>
+</div>
+<!-- Bento Grid for Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+<!-- Background -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg shadow-sm hover:border-primary transition-colors duration-300">
+<div class="flex items-center gap-stack-sm mb-stack-md">
+<span class="material-symbols-outlined text-primary">history_edu</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Background</h3>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant">
+                            With over 6 years in the industry, I've transitioned from purely backend development to embracing the entire stack. I've had the privilege of working with nimble startups and established enterprises, leading efforts to modernize legacy systems and launch greenfield projects that scale to millions of users.
+                        </p>
+</div>
+<!-- Education -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-stack-lg shadow-sm hover:border-primary transition-colors duration-300">
+<div class="flex items-center gap-stack-sm mb-stack-md">
+<span class="material-symbols-outlined text-primary">school</span>
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Education</h3>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<div class="border-l-2 border-outline-variant pl-4 py-1">
+<h4 class="text-label-md font-label-md font-bold text-on-surface">M.S. Computer Science</h4>
+<p class="text-label-sm font-label-sm text-secondary">Tech University, 2018</p>
+</div>
+<div class="border-l-2 border-outline-variant pl-4 py-1">
+<h4 class="text-label-md font-label-md font-bold text-on-surface">B.S. Software Engineering</h4>
+<p class="text-label-sm font-label-sm text-secondary">State College, 2016</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-auto">
+<div class="w-full py-stack-lg px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-container-max mx-auto">
+<!-- Brand Logo / Copyright -->
+<div class="flex flex-col items-center md:items-start gap-stack-sm">
+<span class="text-label-md font-headline-sm text-on-surface font-bold">DevPortfolio</span>
+<span class="text-body-md font-body-md text-secondary text-sm">© 2024 Developer Portfolio. All rights reserved.</span>
+</div>
+<!-- Links -->
+<div class="flex gap-gutter items-center">
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-opacity duration-300 cursor-pointer" href="#">GitHub</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-opacity duration-300 cursor-pointer" href="#">LinkedIn</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-opacity duration-300 cursor-pointer" href="#">Instagram</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-opacity duration-300 cursor-pointer" href="#">Back to Top</a>
+</div>
+</div>
+</footer>
+</body></html>

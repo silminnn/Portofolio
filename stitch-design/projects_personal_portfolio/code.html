@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DevPortfolio - Projects Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#2d3133",
+                      "surface-container-high": "#e6e8ea",
+                      "on-secondary-container": "#586377",
+                      "on-primary-container": "#eeefff",
+                      "primary-container": "#2563eb",
+                      "on-background": "#191c1e",
+                      "tertiary-container": "#606e83",
+                      "on-surface": "#191c1e",
+                      "on-secondary": "#ffffff",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#0053db",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#0d1c2e",
+                      "secondary-fixed": "#d8e3fb",
+                      "error-container": "#ffdad6",
+                      "outline-variant": "#c3c6d7",
+                      "secondary-container": "#d5e0f8",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#111c2d",
+                      "surface-container-highest": "#e0e3e5",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#bcc7de",
+                      "primary": "#004ac6",
+                      "outline": "#737686",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f7f9fb",
+                      "primary-fixed": "#dbe1ff",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#d5e3fc",
+                      "surface-variant": "#e0e3e5",
+                      "on-surface-variant": "#434655",
+                      "on-tertiary-container": "#e9f0ff",
+                      "on-primary-fixed": "#00174b",
+                      "tertiary": "#48566a",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "surface-container-low": "#f2f4f6",
+                      "on-secondary-fixed-variant": "#3c475a",
+                      "surface-container": "#eceef0",
+                      "inverse-primary": "#b4c5ff",
+                      "surface-dim": "#d8dadc",
+                      "secondary": "#545f73",
+                      "tertiary-fixed-dim": "#b9c7df",
+                      "background": "#f7f9fb",
+                      "surface": "#f7f9fb",
+                      "on-tertiary-fixed-variant": "#3a485b",
+                      "primary-fixed-dim": "#b4c5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "section-padding": "80px",
+                      "stack-sm": "8px",
+                      "stack-md": "16px",
+                      "stack-lg": "32px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 flex justify-between items-center px-margin-desktop w-full max-w-container-max mx-auto h-20 bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline">
+<div class="text-body-lg font-headline-md font-bold text-on-surface dark:text-on-surface">DevPortfolio</div>
+<div class="hidden md:flex gap-stack-lg items-center text-label-md font-label-md">
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer transition-all active:scale-95" href="#">Home</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer transition-all active:scale-95" href="#">About</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 cursor-pointer transition-all active:scale-95" href="#">Projects</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer transition-all active:scale-95" href="#">Experience</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer transition-all active:scale-95" href="#">Skills</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer transition-all active:scale-95" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-stack-md py-stack-sm rounded-lg hover:bg-primary-container transition-colors">Hire Me</button>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-padding">
+<header class="mb-section-padding">
+<h1 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-primary mb-stack-sm">PROJECTS</h1>
+<p class="text-body-lg font-body-lg text-secondary max-w-2xl">A curated selection of recent software development projects, showcasing expertise in mobile application design, backend architecture, and modern UI implementation.</p>
+</header>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Project Card 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-[16px] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 hover:border-primary duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full" data-alt="A clean, modern mobile application interface for a recycling app named Bank Sampah, shown on a sleek smartphone frame. The UI features a crisp white background with primary blue accents, displaying a dashboard with eco-friendly icons and statistics. Soft, high-key studio lighting with a light-mode aesthetic, positioned against a plain, off-white studio background to emphasize the interface design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAm3gelQYzeFubK9y7YRgUUb8L4JyO2ZVH7ucOTAsjLWQ3KNEoVGPylM_Mgh4IR6enY2Snv8H1K0vHL_kjETRcfOTF8sG0oAai0DF3QHHx57AvcF1fkj7gJQp9x0Mn_s0le_Gcx1b_Qy4MTj24iEnTrtcbl-dZuoDpvS4rB3qX4ACbKxbJAEks4LdrQP7cX2Yp-Ex3NdxdjgYqX-kCh_616C4wDildYMgPoU3iZE90aCsSnvXhA9Wz-kg"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-stack-sm">Bank Sampah</h2>
+<p class="text-body-md font-body-md text-secondary mb-stack-md flex-grow">A comprehensive mobile application designed to facilitate community waste management and recycling initiatives.</p>
+<div class="flex flex-wrap gap-stack-sm mb-stack-lg">
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Kotlin</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Room</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">MVVM</span>
+</div>
+<a class="inline-flex items-center text-primary font-label-md text-label-md hover:underline underline-offset-4 mt-auto" href="#">
+                        View on GitHub
+                        <span class="material-symbols-outlined ml-1" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project Card 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-[16px] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 hover:border-primary duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full" data-alt="A professional web dashboard interface for a financial analytics platform, displayed on a modern laptop screen. The UI is minimalist, using a light mode theme with deep black text, white containers, and precise blue data visualization charts. Clean, analytical aesthetic with soft directional lighting highlighting the screen against a minimal gray background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuColDrdgYapwL05OfeXCowy87OMqGfOXnbViS2_hNDdWnQORUwW4_GCLixg_O1higrROA88brDvcGw_pKURH531wn4IcPHwAPp5KbQC9ShkQjMgdHOFecXDF5ItXn5fINqYxNkHLyqcFTUsjJ4tm9OGWtmS34fN0jACheEsu3r4ojXi4Wz6l4AcmjmXVCRCS9pbyoTFCX2pkbHSMQygFNVgIMwb6Z4DSVyIRXFPEKBBNkcyqLqBg-SsEA"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-stack-sm">FinTech Analytics Dashboard</h2>
+<p class="text-body-md font-body-md text-secondary mb-stack-md flex-grow">A responsive web application providing real-time financial data visualization and user account management.</p>
+<div class="flex flex-wrap gap-stack-sm mb-stack-lg">
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">React</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">TypeScript</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Tailwind CSS</span>
+</div>
+<a class="inline-flex items-center text-primary font-label-md text-label-md hover:underline underline-offset-4 mt-auto" href="#">
+                        View on GitHub
+                        <span class="material-symbols-outlined ml-1" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project Card 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-[16px] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 hover:border-primary duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full" data-alt="A sophisticated e-commerce API architecture diagram rendered in a clean, modern vector graphic style. The visualization shows data flowing between microservices, databases, and client applications. Rendered in a strict palette of pure white, soft grays, and precise blue lines to indicate connectivity. The aesthetic is highly technical, organized, and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT3ZDDg-X0BTVo6_tlz_rab6fmQgx0FgVF-_JJPpSHPmSpvJC6CE3dpkI8yqK8OX7DWJcanBHwDuUShfYNP37sw2lDrCJdKA2PAhirawwOXTycX4P68hPgqBZnm53wVGm9xW0madu9JUTu4-O6w-0YENq4KrbIJx9Xgn06zmlpaPDqbIMCDS0YzuMUU3Co-TFuE6L1BUTwb-C-tF9c_xsg8etRrduVEhUkZz04pf_tOU_rei_l9lmwCg"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-stack-sm">E-Commerce API Gateway</h2>
+<p class="text-body-md font-body-md text-secondary mb-stack-md flex-grow">A robust microservices architecture handling product catalogs, user authentication, and secure transaction processing.</p>
+<div class="flex flex-wrap gap-stack-sm mb-stack-lg">
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Node.js</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Express</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">PostgreSQL</span>
+</div>
+<a class="inline-flex items-center text-primary font-label-md text-label-md hover:underline underline-offset-4 mt-auto" href="#">
+                        View on GitHub
+                        <span class="material-symbols-outlined ml-1" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project Card 4 -->
+<article class="bg-surface-container-lowest border border-outline-variant rounded-[16px] overflow-hidden flex flex-col transition-transform hover:-translate-y-1 hover:border-primary duration-300">
+<div class="h-48 w-full relative overflow-hidden bg-surface-container-low">
+<img class="object-cover w-full h-full" data-alt="A sleek, modern task management desktop application interface shown on a high-end monitor. The UI features a clean kanban board layout with crisp white cards, light gray backgrounds, and minimal blue accents for active states. The scene is brightly lit with natural window light creating soft reflections, adhering to a premium light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1aNzcJ0jpqz4sPVJSMa3f_tu8ZIh9UuNDRJq5QduvvwSafZ2IZ7VoKKmXGzHCTBAn21GMpqG_e4BzbsjW1D4R-48h1U9Ow45SVDYQhULJfu7ojYlpUn3RbRq0qBYouwKnih7j9nhWG4SzDmb2sdXLjA9UCofVA9oZc9l6ISRRJz0ts6YGVfWMbcU6O61F6WT2xrlKh6fq3N6fe-_rRlgQQlfDPGpJc3kKPrDY1HUtNcbCoFKblj_rXQ"/>
+</div>
+<div class="p-stack-lg flex flex-col flex-grow">
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-stack-sm">TaskFlow Pro</h2>
+<p class="text-body-md font-body-md text-secondary mb-stack-md flex-grow">A desktop productivity application featuring drag-and-drop kanban boards, time tracking, and team collaboration tools.</p>
+<div class="flex flex-wrap gap-stack-sm mb-stack-lg">
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Electron</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">Vue.js</span>
+<span class="bg-surface-bright border border-outline-variant text-secondary font-label-sm text-label-sm px-2 py-1 rounded">GraphQL</span>
+</div>
+<a class="inline-flex items-center text-primary font-label-md text-label-md hover:underline underline-offset-4 mt-auto" href="#">
+                        View on GitHub
+                        <span class="material-symbols-outlined ml-1" style="font-size: 18px;">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-md bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-auto">
+<div class="text-label-md font-headline-sm text-on-surface">DevPortfolio</div>
+<div class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant">© 2024 Developer Portfolio. All rights reserved.</div>
+<div class="flex gap-stack-md">
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed underline underline-offset-4 transition-opacity duration-300" href="#">GitHub</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed underline underline-offset-4 transition-opacity duration-300" href="#">LinkedIn</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed underline underline-offset-4 transition-opacity duration-300" href="#">Instagram</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed underline underline-offset-4 transition-opacity duration-300" href="#">Back to Top</a>
+</div>
+</footer>
+</body></html>

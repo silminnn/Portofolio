@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects Management - Admin Panel</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration (Theme) -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#e9f0ff",
+                    "surface-tint": "#0053db",
+                    "surface-container-low": "#f2f4f6",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#191c1e",
+                    "primary-container": "#2563eb",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "surface-container": "#eceef0",
+                    "outline-variant": "#c3c6d7",
+                    "tertiary": "#48566a",
+                    "surface-variant": "#e0e3e5",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#b9c7df",
+                    "surface": "#f7f9fb",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#eeefff",
+                    "on-background": "#191c1e",
+                    "surface-bright": "#f7f9fb",
+                    "primary": "#004ac6",
+                    "secondary-fixed": "#d8e3fb",
+                    "on-secondary-container": "#586377",
+                    "on-primary-fixed": "#00174b",
+                    "tertiary-container": "#606e83",
+                    "secondary-container": "#d5e0f8",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary": "#545f73",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#eff1f3",
+                    "inverse-surface": "#2d3133",
+                    "on-surface-variant": "#434655",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "surface-container-high": "#e6e8ea",
+                    "tertiary-fixed": "#d5e3fc",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#3a485b",
+                    "inverse-primary": "#b4c5ff",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#0d1c2e",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "outline": "#737686",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "background": "#f7f9fb",
+                    "on-secondary-fixed": "#111c2d",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#dbe1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "80px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-sm": "8px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "48px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "label-md": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "headline-sm": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "headline-lg": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Plus Jakarta Sans"
+                    ]
+            },
+            "fontSize": {
+                    "label-md": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        
+        /* Thin-stroke icons */
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 300,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex font-body-md text-body-md">
+<!-- SideNavBar (from JSON) -->
+<nav class="bg-surface dark:bg-inverse-surface border-r border-outline-variant dark:border-outline fixed left-0 top-0 h-full flex flex-col p-stack-md gap-stack-sm docked w-[280px] z-50">
+<!-- Header / Brand -->
+<div class="mb-stack-lg px-stack-sm flex items-center gap-stack-md">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant shrink-0">
+<img alt="Admin User Avatar" class="w-full h-full object-cover" data-alt="A small, professional headshot of an administrative user, suitable for a dashboard avatar. Clean lighting, neutral background, minimalist professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkdOjFFJVIt_gqSxaHqgykGRxqeovKbdJI10jizmPIVF4O2fwFj-JNfA29rL3mGwyo_mxFRaxfjlbq4IQeGaXSfCgJ_m9DUO3J67r8zzKE13gZQnTVpWbGQD1lU5TvZNIxYHmcuupGVqFgyPkw906Zqd7NLxALjxCJQ_PYhjGeBRWtcA-MECC6udxP2xY6Xj7E125zr7iwxoptKSRKXbvSWd3-ybBssWs0EiWPLCZO-uHO9TWl-FkYjg"/>
+</div>
+<div>
+<h2 class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed truncate">Admin Panel</h2>
+<p class="text-label-sm font-label-sm text-secondary truncate">Manage Content</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex flex-col gap-1 flex-grow overflow-y-auto">
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">dashboard</span>
+<span class="text-label-md font-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">person</span>
+<span class="text-label-md font-label-md">About</span>
+</a>
+<!-- Active State Navigation -->
+<a class="flex items-center gap-stack-md px-stack-sm py-2 bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary font-bold rounded-lg transition-transform duration-200 ease-in-out active:scale-95" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="text-label-md font-label-md font-bold">Projects</span>
+</a>
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">work</span>
+<span class="text-label-md font-label-md">Experience</span>
+</a>
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">star</span>
+<span class="text-label-md font-label-md">Skills</span>
+</a>
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">mail</span>
+<span class="text-label-md font-label-md">Contact</span>
+</a>
+<a class="flex items-center gap-stack-md px-stack-sm py-2 rounded-lg text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container-low transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined shrink-0 text-primary">description</span>
+<span class="text-label-md font-label-md">CV Management</span>
+</a>
+</div>
+<!-- CTA / Footer -->
+<div class="mt-auto pt-stack-md border-t border-outline-variant">
+<button class="w-full flex items-center justify-center gap-stack-sm px-4 py-2 rounded-lg bg-surface-container-low text-secondary font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+                Logout
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-grow ml-[280px] flex flex-col min-h-screen">
+<!-- TopAppBar (from JSON) -->
+<header class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline sticky top-0 z-40 flex justify-between items-center h-16 px-gutter">
+<!-- Headline -->
+<div class="flex items-center">
+<!-- The JSON specifies 'Dashboard', but contextually this is 'Projects'. I will stick strictly to the JSON content as per the 'Source of Truth Hierarchy' for Content -->
+<h1 class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed">Dashboard</h1>
+</div>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-stack-md">
+<div class="flex items-center gap-stack-sm text-secondary dark:text-secondary-fixed-dim">
+<button aria-label="notifications" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-low hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+</button>
+<button aria-label="settings" class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-low hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+</button>
+</div>
+<div class="w-px h-8 bg-outline-variant mx-2"></div>
+<button class="text-label-sm font-label-sm text-primary dark:text-primary-fixed font-bold hover:text-primary transition-colors cursor-pointer">
+                    Logout
+                </button>
+</div>
+</header>
+<!-- Page Canvas -->
+<main class="flex-grow p-gutter max-w-container-max mx-auto w-full">
+<!-- Page Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-stack-lg gap-stack-md">
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface">Projects Management</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">Manage and update your portfolio projects.</p>
+</div>
+<button class="bg-primary-container text-on-primary rounded-lg px-4 py-2 font-label-md text-label-md flex items-center gap-2 hover:bg-primary transition-colors active:scale-95 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                    Add New Project
+                </button>
+</div>
+<!-- Data Table Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden">
+<!-- Table Controls / Filters (Optional minimalist addition for realism) -->
+<div class="px-stack-md py-stack-sm border-b border-outline-variant bg-surface flex justify-between items-center">
+<div class="relative w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-1.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-label-md focus:border-primary-container focus:ring-2 focus:ring-secondary-fixed outline-none transition-all" placeholder="Search projects..." type="text"/>
+</div>
+<button class="text-secondary hover:text-primary flex items-center gap-1 text-label-sm font-label-sm transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span> Filter
+                    </button>
+</div>
+<!-- The Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="px-stack-md py-3 text-label-sm font-label-sm text-secondary uppercase tracking-wider w-1/4">Title</th>
+<th class="px-stack-md py-3 text-label-sm font-label-sm text-secondary uppercase tracking-wider w-1/3">Description</th>
+<th class="px-stack-md py-3 text-label-sm font-label-sm text-secondary uppercase tracking-wider">Technologies</th>
+<th class="px-stack-md py-3 text-label-sm font-label-sm text-secondary uppercase tracking-wider w-24 text-center">Year</th>
+<th class="px-stack-md py-3 text-label-sm font-label-sm text-secondary uppercase tracking-wider w-24 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant text-body-md font-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-stack-md py-4 font-medium">E-Commerce Redesign</td>
+<td class="px-stack-md py-4 text-on-surface-variant truncate max-w-[300px]">Complete overhaul of a legacy retail platform, improving conversion rates by 25%.</td>
+<td class="px-stack-md py-4">
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">React</span>
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">Tailwind</span>
+</div>
+</td>
+<td class="px-stack-md py-4 text-center text-on-surface-variant">2023</td>
+<td class="px-stack-md py-4 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button aria-label="Edit" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="Delete" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-error hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-stack-md py-4 font-medium">Fintech Dashboard</td>
+<td class="px-stack-md py-4 text-on-surface-variant truncate max-w-[300px]">Data visualization admin panel for financial analysts tracking real-time metrics.</td>
+<td class="px-stack-md py-4">
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">Vue.js</span>
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">D3.js</span>
+</div>
+</td>
+<td class="px-stack-md py-4 text-center text-on-surface-variant">2024</td>
+<td class="px-stack-md py-4 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button aria-label="Edit" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="Delete" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-error hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-stack-md py-4 font-medium">Healthcare App</td>
+<td class="px-stack-md py-4 text-on-surface-variant truncate max-w-[300px]">Mobile application for patient booking and telemedicine consultations.</td>
+<td class="px-stack-md py-4">
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">React Native</span>
+<span class="px-2 py-1 rounded bg-surface-container border border-outline-variant text-label-sm font-label-sm text-tertiary">Firebase</span>
+</div>
+</td>
+<td class="px-stack-md py-4 text-center text-on-surface-variant">2022</td>
+<td class="px-stack-md py-4 text-right">
+<div class="flex justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button aria-label="Edit" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-primary hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button aria-label="Delete" class="w-8 h-8 rounded flex items-center justify-center text-secondary hover:text-error hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="px-stack-md py-3 border-t border-outline-variant bg-surface flex items-center justify-between">
+<span class="text-label-sm font-label-sm text-secondary">Showing 1 to 3 of 12 entries</span>
+<div class="flex gap-1">
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-secondary hover:border-primary hover:text-primary transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded bg-primary-container text-on-primary font-label-sm transition-colors">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-secondary hover:border-primary hover:text-primary transition-colors font-label-sm">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-secondary hover:border-primary hover:text-primary transition-colors font-label-sm">3</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-secondary hover:border-primary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

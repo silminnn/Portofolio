@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin - Experience Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#e9f0ff",
+                        "surface-tint": "#0053db",
+                        "surface-container-low": "#f2f4f6",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#191c1e",
+                        "primary-container": "#2563eb",
+                        "secondary-fixed-dim": "#bcc7de",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#d8dadc",
+                        "surface-container": "#eceef0",
+                        "outline-variant": "#c3c6d7",
+                        "tertiary": "#48566a",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#b9c7df",
+                        "surface": "#f7f9fb",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#eeefff",
+                        "on-background": "#191c1e",
+                        "surface-bright": "#f7f9fb",
+                        "primary": "#004ac6",
+                        "secondary-fixed": "#d8e3fb",
+                        "on-secondary-container": "#586377",
+                        "on-primary-fixed": "#00174b",
+                        "tertiary-container": "#606e83",
+                        "secondary-container": "#d5e0f8",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary": "#545f73",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#eff1f3",
+                        "inverse-surface": "#2d3133",
+                        "on-surface-variant": "#434655",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary-fixed": "#d5e3fc",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#3a485b",
+                        "inverse-primary": "#b4c5ff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#0d1c2e",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "outline": "#737686",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "background": "#f7f9fb",
+                        "on-secondary-fixed": "#111c2d",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dbe1ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding": "80px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "margin-desktop": "48px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f7f9fb; /* background */
+            color: #191c1e; /* on-background */
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex font-body-md text-body-md">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full flex flex-col p-stack-md gap-stack-sm bg-surface border-r border-outline-variant w-[280px] z-40">
+<!-- Brand / Header -->
+<div class="flex items-center gap-stack-sm mb-stack-lg px-unit">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A highly detailed close-up portrait of a professional individual in a minimalist, modern office setting. The lighting is bright and clean, with a soft, high-key light-mode aesthetic. The color palette features stark whites and deep blues, emphasizing competence and authority. The mood is calm, professional, and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8FqOtXgBg9oAC5YC9tZUnKThNGYz0AG0lO_IaIOffJviYu5vYJL2f1G_V-Y4bxxcbrWfiGytQtVr7TuzSJQshJ38kio7fkxiHkWcqvwJjpsrmaCwGVQyJ22ZAdXCG8iHIuMjQ_udZVjUI7Vp5-E9y04tdJ3P4SqtdFLE95c94pkP3s22Lo-nvSvdj5xT4wFDuLvZ5_JvDy0Rp5q9ZV6vPuhgxasxEQe49sIPM8qxDKwwgfigiLShA4g"/>
+</div>
+<div>
+<h2 class="text-headline-sm font-headline-sm text-primary">Admin Panel</h2>
+<p class="text-label-sm font-label-sm text-secondary">Manage Content</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex-1 flex flex-col gap-unit">
+<!-- Dashboard -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="dashboard">dashboard</span>
+<span class="text-label-md font-label-md">Dashboard</span>
+</a>
+<!-- About -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="person">person</span>
+<span class="text-label-md font-label-md">About</span>
+</a>
+<!-- Projects -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="folder_open">folder_open</span>
+<span class="text-label-md font-label-md">Projects</span>
+</a>
+<!-- Experience (Active) -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 bg-secondary-container text-on-secondary-container font-bold rounded-lg transition-transform duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" data-icon="work" data-weight="fill">work</span>
+<span class="text-label-md font-label-md">Experience</span>
+</a>
+<!-- Skills -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="star">star</span>
+<span class="text-label-md font-label-md">Skills</span>
+</a>
+<!-- Contact -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="mail">mail</span>
+<span class="text-label-md font-label-md">Contact</span>
+</a>
+<!-- CV Management -->
+<a class="flex items-center gap-stack-sm px-stack-md py-3 rounded-lg text-secondary hover:bg-surface-container-high transition-colors duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors" data-icon="description">description</span>
+<span class="text-label-md font-label-md">CV Management</span>
+</a>
+</nav>
+<!-- CTA / Logout -->
+<div class="mt-auto pt-stack-md border-t border-outline-variant">
+<button class="w-full flex items-center justify-center gap-stack-sm px-stack-md py-3 rounded-lg text-error hover:bg-error-container transition-colors duration-200">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-label-md font-label-md">Logout</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col ml-[280px]">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center h-16 px-gutter bg-surface border-b border-outline-variant sticky top-0 z-30">
+<h1 class="text-headline-sm font-headline-sm text-primary">Experience</h1>
+<div class="flex items-center gap-stack-sm">
+<!-- Icon Actions -->
+<button class="p-2 text-secondary hover:text-primary transition-colors cursor-pointer rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-secondary hover:text-primary transition-colors cursor-pointer rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<!-- Trailing Secondary Action (Logout repeated visually for TopNav spec, though it's in SideNav too) -->
+<button class="ml-unit text-label-sm font-label-sm text-secondary hover:text-primary transition-colors cursor-pointer px-3 py-1.5 border border-outline-variant rounded-full hover:bg-surface-container-low hidden md:block">
+                    Logout
+                </button>
+</div>
+</header>
+<!-- Page Canvas -->
+<main class="flex-1 p-margin-desktop overflow-y-auto">
+<!-- Header Section -->
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="text-headline-md font-headline-md text-on-surface mb-unit">Professional Experience</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Manage your work history and chronological timeline entries.</p>
+</div>
+<button class="bg-[#2563EB] text-[#FFFFFF] px-6 py-3 rounded-lg text-label-md font-label-md flex items-center gap-2 hover:bg-primary-fixed-variant transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    Add Experience
+                </button>
+</div>
+<!-- Data Table Card -->
+<div class="bg-[#FFFFFF] border border-[#E2E8F0] rounded-[16px] overflow-hidden shadow-sm">
+<!-- Table Controls (Search/Filter mock) -->
+<div class="p-stack-md border-b border-[#E2E8F0] bg-surface-bright flex justify-between items-center gap-stack-md">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest border border-[#E2E8F0] rounded-[8px] text-body-md focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#F0F9FF] transition-all" placeholder="Search experiences..." type="text"/>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 border border-[#E2E8F0] rounded-[8px] text-label-md font-label-md text-secondary hover:border-[#2563EB] hover:text-[#2563EB] bg-surface-container-lowest transition-all">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                        Filter
+                    </button>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-[#F8FAFC] border-b border-[#E2E8F0]">
+<th class="p-stack-md text-label-sm font-label-sm text-secondary uppercase tracking-wider">Position</th>
+<th class="p-stack-md text-label-sm font-label-sm text-secondary uppercase tracking-wider">Organization</th>
+<th class="p-stack-md text-label-sm font-label-sm text-secondary uppercase tracking-wider">Period</th>
+<th class="p-stack-md text-label-sm font-label-sm text-secondary uppercase tracking-wider">Status</th>
+<th class="p-stack-md text-label-sm font-label-sm text-secondary uppercase tracking-wider text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="text-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="border-b border-[#E2E8F0] hover:bg-surface-bright transition-colors group">
+<td class="p-stack-md font-medium text-on-surface">Senior Frontend Engineer</td>
+<td class="p-stack-md">TechNova Solutions</td>
+<td class="p-stack-md text-on-surface-variant text-sm">Jan 2022 - Present</td>
+<td class="p-stack-md">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#F0F9FF] text-[#2563EB] border border-[#E2E8F0]">
+                                        Active
+                                    </span>
+</td>
+<td class="p-stack-md text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-secondary hover:text-[#2563EB] rounded-md hover:bg-[#F0F9FF] transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-1.5 text-secondary hover:text-error rounded-md hover:bg-error-container transition-colors" title="Delete">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-[#E2E8F0] hover:bg-surface-bright transition-colors group">
+<td class="p-stack-md font-medium text-on-surface">UI/UX Designer</td>
+<td class="p-stack-md">Creative Stream Inc.</td>
+<td class="p-stack-md text-on-surface-variant text-sm">Mar 2019 - Dec 2021</td>
+<td class="p-stack-md">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#F8FAFC] text-[#475569] border border-[#E2E8F0]">
+                                        Past
+                                    </span>
+</td>
+<td class="p-stack-md text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-secondary hover:text-[#2563EB] rounded-md hover:bg-[#F0F9FF] transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-1.5 text-secondary hover:text-error rounded-md hover:bg-error-container transition-colors" title="Delete">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-bright transition-colors group">
+<td class="p-stack-md font-medium text-on-surface">Junior Web Developer</td>
+<td class="p-stack-md">WebWorks Agency</td>
+<td class="p-stack-md text-on-surface-variant text-sm">Jun 2017 - Feb 2019</td>
+<td class="p-stack-md">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#F8FAFC] text-[#475569] border border-[#E2E8F0]">
+                                        Past
+                                    </span>
+</td>
+<td class="p-stack-md text-right">
+<div class="flex items-center justify-end gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-1.5 text-secondary hover:text-[#2563EB] rounded-md hover:bg-[#F0F9FF] transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-1.5 text-secondary hover:text-error rounded-md hover:bg-error-container transition-colors" title="Delete">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="p-stack-md border-t border-[#E2E8F0] bg-surface-bright flex justify-between items-center text-sm text-secondary">
+<span>Showing 1 to 3 of 3 entries</span>
+<div class="flex gap-1">
+<button class="px-3 py-1 border border-[#E2E8F0] rounded-[8px] bg-[#FFFFFF] text-outline-variant cursor-not-allowed">Previous</button>
+<button class="px-3 py-1 border border-[#2563EB] rounded-[8px] bg-[#F0F9FF] text-[#2563EB] font-medium">1</button>
+<button class="px-3 py-1 border border-[#E2E8F0] rounded-[8px] bg-[#FFFFFF] text-outline-variant cursor-not-allowed">Next</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
