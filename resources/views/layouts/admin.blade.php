@@ -13,6 +13,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
 
+    <x-theme-script />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-surface text-on-surface font-body-md min-h-screen flex antialiased">
@@ -111,6 +112,7 @@
             </div>
 
             <div class="flex items-center gap-4">
+                <x-theme-toggle />
                 <a href="{{ route('home') }}" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 text-xs text-primary font-semibold hover:underline">
                     <span>Live Site</span>
                     <span class="material-symbols-outlined text-[16px]">arrow_outward</span>

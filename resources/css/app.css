@@ -9,6 +9,9 @@
  * Design tokens — Precision Portfolio (Google Stitch)
  * Reference: stitch_personal_portfolio_admin_panel/precision_portfolio_admin/DESIGN.md
  */
+/* dark: utilities follow the .dark class set by the theme toggle */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
     /* Typography families */
     --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
@@ -140,4 +143,45 @@
         direction: ltr;
         font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
     }
+}
+
+/* Dark theme: same tokens, darker values */
+html.dark {
+    color-scheme: dark;
+    --color-surface: #101316;
+    --color-background: #101316;
+    --color-surface-dim: #101316;
+    --color-surface-bright: #23282e;
+    --color-surface-container-lowest: #181c21;
+    --color-surface-container-low: #1f242a;
+    --color-surface-container: #262b32;
+    --color-surface-container-high: #2e343b;
+    --color-surface-container-highest: #373d45;
+    --color-surface-variant: #373d45;
+    --color-on-surface: #e6e8eb;
+    --color-on-background: #e6e8eb;
+    --color-on-surface-variant: #c3c7d2;
+    --color-secondary: #a9b4c8;
+    --color-secondary-container: #27324a;
+    --color-on-secondary-container: #d5e0f8;
+    --color-tertiary: #b9c7df;
+    --color-outline: #8d90a0;
+    --color-outline-variant: #333a44;
+    --color-primary: #8fafff;
+    --color-on-primary: #04163f;
+    --color-primary-container: #2563eb;
+    --color-on-primary-container: #eeefff;
+    --color-error: #ffb4ab;
+    --color-error-container: #5c1a16;
+    --color-on-error-container: #ffdad6;
+}
+
+/* The darker blue used on hover needs white text */
+html.dark .hover\:bg-primary-container:hover {
+    color: #ffffff;
+}
+
+/* Green status text without its light green pill */
+html.dark .text-\[\#166534\]:not(.bg-\[\#dcfce7\]) {
+    color: #86efac;
 }

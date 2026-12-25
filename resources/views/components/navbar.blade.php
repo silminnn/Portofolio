@@ -41,11 +41,11 @@
         </nav>
 
         {{-- Trailing Action --}}
-        <div class="hidden md:flex items-center gap-3">
-            <a href="{{ route('contact') }}" class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-primary-container transition-colors shadow-sm cursor-pointer active:scale-95 inline-block">
+        <div class="flex items-center gap-1 md:gap-3">
+            <x-theme-toggle />
+            <a href="{{ route('contact') }}" class="bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded-lg hover:bg-primary-container transition-colors shadow-sm cursor-pointer active:scale-95 hidden md:inline-block">
                 Hire Me
             </a>
-        </div>
 
         {{-- Mobile Menu Toggle Button --}}
         <button type="button" 
@@ -55,6 +55,7 @@
                 aria-label="Toggle navigation">
             <span class="material-symbols-outlined">menu</span>
         </button>
+        </div>
     </div>
 
     {{-- Mobile Menu Dropdown --}}
